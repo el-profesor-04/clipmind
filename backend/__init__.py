@@ -1,0 +1,1 @@
+"""ClipMind backend package."""

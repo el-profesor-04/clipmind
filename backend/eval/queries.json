@@ -1,0 +1,146 @@
+[
+  {
+    "id": "q01",
+    "query": "that dalgona coffee reel without a blender",
+    "visual_query": "iced coffee glass with whipped brown foam",
+    "bucket": "spoken",
+    "expected_video_id": "vid_demo_scroll1",
+    "expected_start_sec": 0.0,
+    "expected_end_sec": 22.0
+  },
+  {
+    "id": "q02",
+    "query": "2 tbsp instant coffee 2 tbsp sugar whisk 3 minutes",
+    "visual_query": "coffee recipe ingredients text on dark background",
+    "bucket": "ocr",
+    "expected_video_id": "vid_demo_scroll1",
+    "expected_start_sec": 0.0,
+    "expected_end_sec": 22.0
+  },
+  {
+    "id": "q03",
+    "query": "FlexiSpot E7 price 399 15 year warranty",
+    "visual_query": "browser price comparison table standing desks",
+    "bucket": "ocr",
+    "expected_video_id": "vid_demo_scroll1",
+    "expected_start_sec": 22.0,
+    "expected_end_sec": 44.0
+  },
+  {
+    "id": "q04",
+    "query": "Uplift V2 Commercial bamboo top cost",
+    "visual_query": "standing desk pricing webpage",
+    "bucket": "ocr",
+    "expected_video_id": "vid_demo_scroll1",
+    "expected_start_sec": 22.0,
+    "expected_end_sec": 44.0
+  },
+  {
+    "id": "q05",
+    "query": "what grind setting and brew time for DF64 espresso",
+    "visual_query": "espresso barista tutorial card",
+    "bucket": "spoken",
+    "expected_video_id": "vid_demo_scroll1",
+    "expected_start_sec": 44.0,
+    "expected_end_sec": 66.0
+  },
+  {
+    "id": "q06",
+    "query": "18g dose 36g yield 93C water temperature",
+    "visual_query": "espresso cheat sheet text",
+    "bucket": "ocr",
+    "expected_video_id": "vid_demo_scroll1",
+    "expected_start_sec": 44.0,
+    "expected_end_sec": 66.0
+  },
+  {
+    "id": "q07",
+    "query": "morning walk along shaded tree-lined trail with joggers",
+    "visual_query": "green park trees and sunny blue sky",
+    "bucket": "spoken",
+    "expected_video_id": "vid_demo_parkwalk",
+    "expected_start_sec": 0.0,
+    "expected_end_sec": 18.0
+  },
+  {
+    "id": "q08",
+    "query": "where was that red ice cream cart on my park walk",
+    "visual_query": "bright red ice cream pushcart with red striped umbrella on green park grass",
+    "bucket": "pure_visual",
+    "expected_video_id": "vid_demo_parkwalk",
+    "expected_start_sec": 18.0,
+    "expected_end_sec": 36.0
+  },
+  {
+    "id": "q09",
+    "query": "red pushcart with striped umbrella selling gelato",
+    "visual_query": "red gelato cart with umbrella on park path",
+    "bucket": "pure_visual",
+    "expected_video_id": "vid_demo_parkwalk",
+    "expected_start_sec": 18.0,
+    "expected_end_sec": 36.0
+  },
+  {
+    "id": "q10",
+    "query": "pistachio mango gelato 5 dollars conservatory",
+    "visual_query": "red street cart in park",
+    "bucket": "ocr",
+    "expected_video_id": "vid_demo_parkwalk",
+    "expected_start_sec": 18.0,
+    "expected_end_sec": 36.0
+  },
+  {
+    "id": "q11",
+    "query": "stone bench near botanical garden 1.8 mile loop",
+    "visual_query": "park trees near trail map",
+    "bucket": "spoken",
+    "expected_video_id": "vid_demo_parkwalk",
+    "expected_start_sec": 36.0,
+    "expected_end_sec": 54.0
+  },
+  {
+    "id": "q12",
+    "query": "FlexiSpot E7 Pro C-Frame 469 USB-C keypad",
+    "visual_query": "safari browser standing desk flash sale",
+    "bucket": "ocr",
+    "expected_video_id": "vid_demo_scroll2",
+    "expected_start_sec": 0.0,
+    "expected_end_sec": 21.0
+  },
+  {
+    "id": "q13",
+    "query": "Herman Miller Jarvis Bamboo 645 cable tray promo",
+    "visual_query": "standing desk deal browser screen",
+    "bucket": "ocr",
+    "expected_video_id": "vid_demo_scroll2",
+    "expected_start_sec": 0.0,
+    "expected_end_sec": 21.0
+  },
+  {
+    "id": "q14",
+    "query": "how hot should water be for ceremonial matcha latte",
+    "visual_query": "iced matcha latte drink cup",
+    "bucket": "spoken",
+    "expected_video_id": "vid_demo_scroll2",
+    "expected_start_sec": 21.0,
+    "expected_end_sec": 42.0
+  },
+  {
+    "id": "q15",
+    "query": "3g matcha 40ml 78C bamboo whisk W motion honey",
+    "visual_query": "green recipe card for matcha drink",
+    "bucket": "ocr",
+    "expected_video_id": "vid_demo_scroll2",
+    "expected_start_sec": 21.0,
+    "expected_end_sec": 42.0
+  },
+  {
+    "id": "q16",
+    "query": "compare standing desk prices I scrolled past across days",
+    "visual_query": "standing desk price comparison",
+    "bucket": "cross_clip",
+    "expected_video_id": "vid_demo_scroll1",
+    "expected_start_sec": 22.0,
+    "expected_end_sec": 44.0
+  }
+]

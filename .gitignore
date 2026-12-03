@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Local data & secrets
+.env
+data/clipmind.db
+data/clipmind.db-*
+data/cold_store/
+data/keyframes/
+data/uploads/
+data/test_videos/
+data/kaggle_videos/
+data/hf_videos/
+data/hf_long_videos/
+data/hf_ego4d_scale/
+data/supercuts/
+data/demo/
+*.log
+.DS_Store
